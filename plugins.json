@@ -306,7 +306,7 @@
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 35359,
+    "fileSize": 35872,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -315,7 +315,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=jkanime.net&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-bb5467379bf01cb23a81e26d430afe1b36ea2ebf7dc56160aa78de574e55f977",
+    "fileHash": "sha256-d144cfec5c1b59ef006e25c08cad4df0d2226262ef2e675241406e2fe8e0f86c",
     "description": "JKAnime - Watch anime online in high quality for free."
   },
   {
