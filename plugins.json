@@ -213,13 +213,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasFlixProvider.cs3",
     "status": 1,
-    "version": 8,
+    "version": 10,
     "name": "DoramasFlixProvider",
     "internalName": "DoramasFlixProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 40433,
+    "fileSize": 34496,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -227,7 +227,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=doramasflix.co&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-32fa90051611770ab71e9e84ae51fb99df2123cefcf0c791ac9505207a87a80b",
+    "fileHash": "sha256-bf2a4b9d537aea66e3deb281078f58946b3289a7caab8a5eaab07e8442c3e40e",
     "description": "Doramasflix - Watch Asian dramas online in high quality."
   },
   {
@@ -300,13 +300,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/JKAnimeProvider.cs3",
     "status": 1,
-    "version": 9,
+    "version": 12,
     "name": "JKAnimeProvider",
     "internalName": "JKAnimeProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 35872,
+    "fileSize": 40812,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -315,7 +315,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=jkanime.net&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-d144cfec5c1b59ef006e25c08cad4df0d2226262ef2e675241406e2fe8e0f86c",
+    "fileHash": "sha256-cd1ca6daf1169c4208d5c249ed06e665e18d8d8a4d4b20e920171d92f09d9078",
     "description": "JKAnime - Watch anime online in high quality for free."
   },
   {
